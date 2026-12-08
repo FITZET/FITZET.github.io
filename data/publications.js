@@ -5,14 +5,14 @@ window.publications = [
     "type": "conference",
     "title": "A Lightweight Function-Aware Monitoring and Calibration Framework for Aging-Resilient RRAM In-Memory Computing",
     "authors": [
-      "Chao Wang",
       "Zixuan Shen",
       "Sunbin Deng",
       "Yingchen Ji",
       "Haoran Wang",
       "Zhanlong Lou",
       "Yimao Cai",
-      "Zongwei Wang"
+      "Zongwei Wang",
+      "Chao Wang"
     ],
     "venue": "IEEE International Conference on Microelectronics (ICM), 2026",
     "shortVenue": "ICM",
