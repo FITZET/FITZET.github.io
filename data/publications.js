@@ -1,6 +1,86 @@
 window.publications = [
   {
     "year": 2026,
+    "month": 12,
+    "type": "conference",
+    "title": "A Lightweight Function-Aware Monitoring and Calibration Framework for Aging-Resilient RRAM In-Memory Computing",
+    "authors": [
+      "Chao Wang",
+      "Zixuan Shen",
+      "Sunbin Deng",
+      "Yingchen Ji",
+      "Haoran Wang",
+      "Zhanlong Lou",
+      "Yimao Cai",
+      "Zongwei Wang"
+    ],
+    "venue": "IEEE International Conference on Microelectronics (ICM), 2026",
+    "shortVenue": "ICM",
+    "url": "https://www.ieee-icm.org/assets/ICM2026_Programme_Book.pdf",
+    "summary": "A lightweight function-aware monitoring and calibration framework designed to improve the aging resilience of RRAM in-memory computing."
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "type": "conference",
+    "title": "An Energy-Efficient and High-Accuracy Position-Encoded RRAM Aging Monitor for Reliable Compute-in-Memory Systems",
+    "authors": [
+      "Zixuan Shen",
+      "Sunbin Deng",
+      "Yingchen Ji",
+      "Jiarui Xu",
+      "Haoran Wang",
+      "Zhanlong Lou",
+      "Yimao Cai",
+      "Zongwei Wang",
+      "Chao Wang"
+    ],
+    "venue": "IEEE International Conference on Integrated Circuits, Technologies and Applications (ICTA), 2026",
+    "shortVenue": "ICTA",
+    "url": "https://ieee-icta.org/wp-content/uploads/2026/10/LatestICTA-2026-Brochure-17.6-x-25-cm.pdf"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "type": "conference",
+    "title": "An Energy-Efficient Reconfigurable NoC-Based YOLO Hardware Accelerator with Workload Balancing and Pre-Loading Zero-Skipping for Edge Vision Applications",
+    "authors": [
+      "Ziang Duan",
+      "Zixuan Shen",
+      "Jiajun Wu",
+      "Yuansheng Zhao",
+      "Zhigang Wu",
+      "Peng Zhou",
+      "Jiang Tang",
+      "Chao Wang"
+    ],
+    "venue": "IEEE International Conference on Integrated Circuits, Technologies and Applications (ICTA), 2026",
+    "shortVenue": "ICTA",
+    "url": "https://ieee-icta.org/wp-content/uploads/2026/10/LatestICTA-2026-Brochure-17.6-x-25-cm.pdf"
+  },
+  {
+    "year": 2026,
+    "month": 9,
+    "type": "conference",
+    "title": "An Energy-Efficient, SCA-Resilient AES Encryption Accelerator Design with Dual-Rail SRAM LIM Macro for Edge Devices",
+    "authors": [
+      "Zhongyu He",
+      "Zixuan Shen",
+      "Nay Aung Kyaw",
+      "Yuansheng Zhao",
+      "Shirui Sheng",
+      "Kwen Siong Chong",
+      "Bah Hwee Gwee",
+      "Chao Wang"
+    ],
+    "venue": "IEEE International Conference on Artificial Intelligence Circuits and Systems (AICAS), 2026",
+    "shortVenue": "AICAS",
+    "coFirstAuthor": true,
+    "url": "https://2026.ieee-aicas.org/program/",
+    "summary": "An energy-efficient AES accelerator using a dual-rail SRAM logic-in-memory macro to strengthen side-channel-attack resilience for edge devices."
+  },
+  {
+    "year": 2026,
     "month": 9,
     "type": "journal",
     "title": "An Energy- and Area-Efficient AdEx Neuron Design Based on a Novel Area-Efficient Fast-Convergence CORDIC",
@@ -68,9 +148,9 @@ window.publications = [
     "summary": "A 40-nm GALS neuromorphic processor combining manifold-based hybrid ANN-SNN inference with gradient-free on-chip adaptation for robust and energy-efficient edge intelligence."
   },
   {
-    "year": 2026,
-    "month": 8,
-    "type": "preprint",
+    "year": 2027,
+    "month": 3,
+    "type": "conference",
     "title": "Unified Lookup-Table Inference with Signed-Digit K/V Caches for Ternary LLMs",
     "authors": [
       "Ziang Duan",
@@ -85,8 +165,8 @@ window.publications = [
       "Pengpeng Zhou",
       "Chao Wang"
     ],
-    "venue": "arXiv preprint, 2026",
-    "shortVenue": "arXiv",
+    "venue": "IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2027 (accepted)",
+    "shortVenue": "HPCA",
     "url": "https://arxiv.org/abs/2608.03229",
     "arxiv": "2608.03229",
     "summary": "A unified lookup-table datapath for ternary LLM projections and attention, using signed-digit K/V caches to avoid dense cache materialization."
